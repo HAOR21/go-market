@@ -1,0 +1,8 @@
+{"level":"info","time":"2024-03-19T12:49:49.215+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-19T12:49:49.216+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-19T12:49:49.216+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"error","time":"2024-03-19T12:53:47.006+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/api/basicdata/material.go:60","msg":"无该材料的购买记录","serviceName":"serviceName","error":"record not found"}
+{"level":"info","time":"2024-03-19T12:54:01.746+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-19T12:54:01.747+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-19T12:54:01.747+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"error","time":"2024-03-19T12:57:08.358+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/api/basicdata/material.go:64","msg":"剩余材料不足","serviceName":"serviceName"}

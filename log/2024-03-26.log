@@ -1,0 +1,21 @@
+{"level":"info","time":"2024-03-26T19:25:43.378+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T19:25:43.380+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-26T19:25:43.380+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"info","time":"2024-03-26T19:27:58.361+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/api/basicdata/material.go:37","msg":"创建材料成功","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:10:47.766+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:10:47.766+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-26T21:10:47.767+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"info","time":"2024-03-26T21:24:12.079+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:24:12.079+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-26T21:24:12.079+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"info","time":"2024-03-26T21:24:20.710+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/api/basicdata/material.go:37","msg":"创建材料成功","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:24:52.313+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/api/basicdata/material.go:37","msg":"创建材料成功","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:28:35.779+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:28:35.780+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-26T21:28:35.780+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"info","time":"2024-03-26T21:30:03.835+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:30:03.835+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-26T21:30:03.835+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"info","time":"2024-03-26T21:34:30.730+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-26T21:34:30.730+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-26T21:34:30.730+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}

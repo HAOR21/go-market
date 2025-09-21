@@ -1,0 +1,8 @@
+{"level":"info","time":"2024-03-27T16:19:14.494+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-27T16:19:14.495+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-27T16:19:14.495+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"info","time":"2024-03-27T16:19:54.110+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/api/basicdata/material.go:37","msg":"创建材料成功","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-27T17:33:27.162+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:90","msg":"DefaultLogger init success","serviceName":"serviceName"}
+{"level":"info","time":"2024-03-27T17:33:27.163+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:19","msg":"test","serviceName":"serviceName","string":"string","int":3,"time":1}
+{"level":"info","time":"2024-03-27T17:33:27.163+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/Init/logger.go:25","msg":"test-","serviceName":"serviceName","string":"string","int":1,"time":1}
+{"level":"error","time":"2024-03-27T17:36:04.640+0800","linenum":"C:/Users/HAO R/GolandProjects/Market/api/basicdata/user.go:37","msg":"密码错误!","serviceName":"serviceName","error":"crypto/bcrypt: hashedPassword is not the hash of the given password"}
